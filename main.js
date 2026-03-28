@@ -1,6 +1,6 @@
-let sectionPhoto = document.querySelector("#photos");
+const sectionPhoto = document.querySelector("#photos");
 
-for (let i = 0; i < 100; i++) {
+for (let i = 0; i <= 100; i++) {
   let photoDiv = document.createElement("div");
   photoDiv.className = "photodiv";
   sectionPhoto.appendChild(photoDiv);
@@ -12,8 +12,8 @@ for (let i = 0; i < 100; i++) {
   photoDiv.appendChild(photoDesc);
 }
 
-let addImg = document.querySelector("#addimg");
-let clickerCount = 99;
+const addImg = document.querySelector("#add");
+let clickerCount = 100;
 addImg.addEventListener("click", () => {
   clickerCount++;
   console.log(clickerCount);
@@ -25,5 +25,21 @@ addImg.addEventListener("click", () => {
   photoDiv.appendChild(photo);
   let photoDesc = document.createElement("p");
   photoDesc.textContent = `#${clickerCount}`;
+  photoDiv.appendChild(photoDesc);
+});
+
+const selectNum = document.querySelector("#selectnum");
+const addNum = document.querySelector("#addnum");
+
+addNum.addEventListener("click", () => {
+  let number = Number(selectNum.value);
+  let photoDiv = document.createElement("div");
+  photoDiv.className = "photodiv";
+  sectionPhoto.appendChild(photoDiv);
+  let photo = document.createElement("img");
+  photo.src = `https://picsum.photos/id/${number}/200/200`;
+  photoDiv.appendChild(photo);
+  let photoDesc = document.createElement("p");
+  photoDesc.textContent = `#${number}`;
   photoDiv.appendChild(photoDesc);
 });
