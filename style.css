@@ -16,7 +16,6 @@ main {
   align-items: center;
 }
 .photos {
-  padding: 20px;
   display: grid;
   grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
   grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
@@ -26,4 +25,16 @@ main {
   background-color: #1f1e33;
   color: white;
   margin: 10px;
+}
+.addimg {
+  position: sticky;
+  bottom: 20px;
+  font-family: "Geo", sans-serif;
+  font-size: 40px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  padding: 10px;
+  color: white;
+  background-color: #1f1e33;
+  border: 2px white solid;
 }
